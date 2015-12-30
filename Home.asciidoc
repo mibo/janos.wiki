@@ -1,0 +1,4 @@
+= Janos wiki!
+
+== Introduction
+This extension provides _Java Annotations_ for defining the OData (V2) EDM and Interfaces (Hooks) for attaching generic data sources providing the data. The extension is based (forked) from the _Apache Olingo Annotation Processor_ (see http://olingo.apache.org[Olingo Homepage] and http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22olingo-odata2-annotation-processor%22[Maven Central]).
